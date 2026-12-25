@@ -12,7 +12,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director
 
 [Website](https://srdjankotarlic.github.io/stream-deck-werewolf/) · [All 111 functions](https://srdjankotarlic.github.io/stream-deck-werewolf/functions.html) · [FAQ](#faq)
 
-![Stream Deck XL on a desk with the Werewolf village page: the moon, rites, volume, music and candle timers](images/stream-deck-werewolf.jpg)
+![Stream Deck in a dark room with Stream Deck Werewolf keys: the moon, The Hunt, howl, raven, thunder and a D20](images/stream-deck-werewolf.jpg)
 
 ![What is inside Stream Deck Werewolf](images/inside.png)
 
@@ -65,7 +65,7 @@ Three nights around every full moon, on its own.
 
 Paper by day and the old names, two settings away.
 
-![Stream Deck XL with the Werewolf Hunt page: howl, raven, owl, thunder, dice and omens](images/stream-deck-werewolf-desk.jpg)
+![Stream Deck XL with the Village page of Stream Deck Werewolf: the moon, rites, volume, music and candle timers](images/stream-deck-werewolf-desk.jpg)
 
 ## Buy and download
 
@@ -122,4 +122,4 @@ No. $5 once.
 
 ---
 
-Desk photographs by Josh Sorenson on Pexels, with the real key artwork placed on the keys. Engravings: Maurice Sand 1858, La galipote (Pannemaker), Virgil Solis, Olaus Magnus 1555 and Jan van de Velde II 1626 (Cleveland Museum of Art, CC0). Symbols cut from work by Lorc, Delapouite and others at [game-icons.net](https://game-icons.net), CC BY 3.0. The sounds are field recordings, most of them in the public domain; tawny owl by W.carter, CC BY 4.0. The full list is in the download. This repository holds the website and pictures. The paid files are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
+Desk photographs by Chris Hardy on Unsplash and Josh Sorenson on Pexels, with the real key artwork placed on the keys. Engravings: Maurice Sand 1858, La galipote (Pannemaker), Virgil Solis, Olaus Magnus 1555 and Jan van de Velde II 1626 (Cleveland Museum of Art, CC0). Symbols cut from work by Lorc, Delapouite and others at [game-icons.net](https://game-icons.net), CC BY 3.0. The sounds are field recordings, most of them in the public domain; tawny owl by W.carter, CC BY 4.0. The full list is in the download. This repository holds the website and pictures. The paid files are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
