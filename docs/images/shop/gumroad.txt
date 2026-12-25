@@ -1,0 +1,23 @@
+<p><strong>Stream Deck Werewolf.</strong> Horror and game night keys for your Mac: howls, storms, dice, omens and the real moon, with 111 working functions behind them.</p>
+<p><strong>It follows the real moon.</strong> One key shows tonight's moon, another counts the nights to the next full one. For three nights around it, the whole deck turns red.</p>
+<p><strong>Village.</strong> The everyday page: volume as a moon that fills, timers as candles that burn down, music, lock, Dark Mode, weather, battery. In the corner, a pair of eyes that blinks.</p>
+<p><strong>Hunt.</strong> Ten recordings: howl, raven, owl, growl, thunder, church bell, fire, wind, rain and a night field. Dice from D6 to D100, an omen, a coin, name picker, death and kill counters. Night Falls is for Mafia, werewolf games and other tabletop evenings: it howls and dims the Mac's own screen, then rings the bells at daybreak.</p>
+<p><strong>Quill.</strong> For writing: candle timers, copy and paste, dictation, word count, read aloud, saved text.</p>
+<p><strong>Mill.</strong> The Mac at work: CPU and network as a growing pine forest, memory, disk, meeting keys, folders and apps.</p>
+<p><strong>Rites.</strong> The Hearth lowers the volume, turns the Mac dark and warms the screen. Press it again and your old settings come back. The Hunt, The Council, The Cell and Cockcrow work the same way, and My Rite is yours to fill.</p>
+<h3>In the download</h3>
+<ul><li>The Werewolf plugin with 111 functions</li><li>Four ready pages for each Stream Deck size</li><li>145 icons for keys of other plugins</li><li>Setup guide and a searchable list of every function</li></ul>
+<h3>What you need</h3>
+<ul><li>A Mac with macOS 13 or newer. It does not run on Windows.</li><li>Stream Deck app 6.6 or newer</li><li>Any Stream Deck with keys. Pages are ready for XL (32 keys), the 15-key model, Stream Deck +, Neo and Mini.</li></ul>
+<h3>Questions</h3>
+<p><strong>Will it change the profiles I have now?</strong> No. Werewolf adds its own profile next to yours, and one key takes you back.</p>
+<p><strong>Can I use single keys on my own pages?</strong> Yes. Drag any function from the list onto any key.</p>
+<p><strong>I would rather read plain names.</strong> That is how it starts: Lock, Volume, Battery. Old names, such as Bar the Door, are one setting away. So are paper by day, always red, and keys with no engraving.</p>
+<p><strong>Which permissions does it need?</strong> macOS asks the first time a key needs one: Accessibility for moving windows, Automation for Finder and Music, Screen Recording for screenshots.</p>
+<p><strong>What was it tested on?</strong> An Apple silicon Mac with macOS 27, Stream Deck 8.0 and a Stream Deck XL. Pages for the other models, Intel Macs, Spotify and the keys for meeting apps were checked in automated tests and not in live use.</p>
+<p><strong>Is it a subscription?</strong> No. $5 once.</p>
+<h3>More for your Stream Deck</h3>
+<ul><li><a href="https://kotagimna.gumroad.com/l/stream-deck-mega-pack">Stream Deck Mega Pack</a>: OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6</li><li><a href="https://kotagimna.gumroad.com/l/materials-stream-deck">Stream Deck Mac Toolkit</a>: five Mac plugins with 729 functions, $8</li><li><a href="https://kotagimna.gumroad.com/l/kerf-stream-deck">Stream Deck Mac Control</a>: 127 Mac functions with ready pages, $7</li><li><a href="https://kotagimna.gumroad.com/l/kerf-live">Stream Deck Live Icons</a>: 176 icons for OBS, Twitch and VTubers, $4.99</li></ul>
+<h3>Pictures and sounds</h3>
+<p>Engravings: Maurice Sand 1858, La galipote (Pannemaker), Virgil Solis, Olaus Magnus 1555 and Jan van de Velde II 1626 (Cleveland Museum of Art, CC0). Symbols cut from work by Lorc, Delapouite and others at <a href="https://game-icons.net">game-icons.net</a>, CC BY 3.0. The sounds are field recordings, most of them in the public domain; tawny owl by W.carter, CC BY 4.0. The full list is in the download.</p>
+<p>Desk photographs by Josh Sorenson on Pexels, with the real key artwork placed on the keys. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.</p>
