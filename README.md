@@ -75,7 +75,7 @@ Paper by day and the old names, two settings away.
 - A setup guide and a searchable list of every function
 
 1. **[GitHub Sponsors, $5](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=702909)**
-2. **[itch.io, $5](https://srdjankotarlic.itch.io/werewolf-stream-deck-mac)**
+2. **[itch.io, $5](https://srdjankotarlic.itch.io/werewolf-stream-deck-mac?utm_source=github&utm_medium=referral&utm_campaign=werewolf&utm_content=setup)**
 3. **[Gumroad, $5](https://kotagimna.gumroad.com/l/werewolf-stream-deck)**
 
 Save the download, unzip it if it is a ZIP, then double-click the `.streamDeckPlugin` file and confirm with Install.
@@ -111,7 +111,7 @@ No. $5 once.
 
 ## More for your Stream Deck
 
-- [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack): OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6
+- [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) includes nine plugins and five icon packs for $6. The ATEM icons are artwork for your existing controls.
 - [Stream Deck Mac Toolkit](https://github.com/srdjankotarlic/stream-deck-materials): five plugins for Mac with 729 functions, $8
 - [Stream Deck Mac Control](https://github.com/srdjankotarlic/stream-deck-mac-control): 127 Mac functions with ready pages, $7
 - [Stream Deck Live Icons](https://github.com/srdjankotarlic/stream-deck-live-icons): 176 icons for OBS, Twitch and VTubers, $4.99
